@@ -1,0 +1,7 @@
+venv/
+.DS_Store
+data/
+best_model_v2.pt
+files_to_remove/
+__pycache__/
+*.pyc
